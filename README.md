@@ -4,8 +4,6 @@ A native Kotlin Android app (API 26–36, tested on Android 15 & Android 17) for
 
 ## Download & Install (Android)
 
-> **Private Repository Note:** Because this repository is **private**, stay signed in to your GitHub account (`chromechris`) in your Android browser when opening the links below or downloading the repository ZIP.
-
 ### Direct APK Downloads (from Repository `apk/` Folder)
 - **Recommended (Release APK, 1.68 MB, R8-shrunk):** [`apk/CoreHealth-v2.1.0-release.apk`](apk/CoreHealth-v2.1.0-release.apk)  
   [Open in GitHub](https://github.com/chromechris/CoreHealth/blob/main/apk/CoreHealth-v2.1.0-release.apk) · [Direct Download](https://github.com/chromechris/CoreHealth/raw/main/apk/CoreHealth-v2.1.0-release.apk)
