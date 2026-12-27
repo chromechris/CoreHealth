@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoreHealth</string>
+    <string name="app_tagline">Processor Health Diagnostics</string>
+
+    <string name="tab_overview">Overview</string>
+    <string name="tab_diagnostics">Diagnostics</string>
+    <string name="tab_history">History</string>
+
+    <string name="action_run_full">Run Full Health Check</string>
+    <string name="action_run_stress">Start Diagnostics</string>
+    <string name="action_stop">Stop Test</string>
+    <string name="action_share">Share Report</string>
+    <string name="action_clear_history">Clear</string>
+
+    <string name="profile_quick">Quick · 15s</string>
+    <string name="profile_standard">Standard · 60s</string>
+    <string name="profile_endurance">Endurance · 180s</string>
+
+    <string name="verdict_untested">Not Tested Yet</string>
+    <string name="verdict_untested_desc">Run a diagnostic check to evaluate CPU integrity, scaling, and thermal stability.</string>
+
+    <string name="safety_note">Safety protection auto-stops the stress test if thermal status reaches Critical or battery reaches 48 °C.</string>
+</resources>

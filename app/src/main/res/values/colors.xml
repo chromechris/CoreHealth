@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core surfaces -->
+    <color name="bg_root">#0B0F14</color>
+    <color name="bg_surface">#121821</color>
+    <color name="bg_surface_elevated">#18202C</color>
+    <color name="bg_surface_subtle">#0F151D</color>
+    <color name="stroke_hairline">#232E3E</color>
+    <color name="stroke_accent">#2F4259</color>
+
+    <!-- Text -->
+    <color name="text_primary">#EEF3F8</color>
+    <color name="text_secondary">#9AA9BC</color>
+    <color name="text_muted">#66768A</color>
+
+    <!-- Brand & semantic telemetry colors -->
+    <color name="accent_emerald">#2EE6A6</color>
+    <color name="accent_emerald_dim">#1D3D35</color>
+    <color name="accent_cyan">#4DA3FF</color>
+    <color name="accent_cyan_dim">#182E47</color>
+    <color name="accent_amber">#FFB020</color>
+    <color name="accent_amber_dim">#3B2E16</color>
+    <color name="accent_coral">#FF5A5F</color>
+    <color name="accent_coral_dim">#3E1E22</color>
+    <color name="accent_violet">#9D7BFF</color>
+
+    <!-- Bottom bar -->
+    <color name="nav_bg">#0E131B</color>
+    <color name="nav_active_indicator">#19283B</color>
+</resources>
