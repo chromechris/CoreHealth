@@ -1,6 +1,26 @@
 # CoreHealth
 
-A native Kotlin Android app (API 26–36, tested up to Android 17 / API 37) for testing and monitoring smartphone processor (SoC) health completely offline — no root and no special permissions required.
+A native Kotlin Android app (API 26–36, tested on Android 15 & Android 17) for testing and monitoring smartphone processor (SoC) health completely offline — no root and no special permissions required.
+
+## Download & Install (Android)
+
+> **Private Repository Note:** Because this repository is **private**, stay signed in to your GitHub account (`chromechris`) in your Android browser when opening the links below or downloading the repository ZIP.
+
+### Direct APK Downloads (from Repository `apk/` Folder)
+- **Recommended (Release APK, 1.68 MB, R8-shrunk):** [`apk/CoreHealth-v2.1.0-release.apk`](apk/CoreHealth-v2.1.0-release.apk)  
+  [Open in GitHub](https://github.com/chromechris/CoreHealth/blob/main/apk/CoreHealth-v2.1.0-release.apk) · [Direct Download](https://github.com/chromechris/CoreHealth/raw/main/apk/CoreHealth-v2.1.0-release.apk)
+- **Debug APK (5.81 MB, debuggable, `com.corehealth.cpu.debug`):** [`apk/CoreHealth-v2.1.0-debug.apk`](apk/CoreHealth-v2.1.0-debug.apk)  
+  [Open in GitHub](https://github.com/chromechris/CoreHealth/blob/main/apk/CoreHealth-v2.1.0-debug.apk) · [Direct Download](https://github.com/chromechris/CoreHealth/raw/main/apk/CoreHealth-v2.1.0-debug.apk)
+
+Both APKs are also included inside GitHub's **Code → Download ZIP**.
+
+### GitHub Release Assets (`v2.1.0`)
+- **Release Page:** https://github.com/chromechris/CoreHealth/releases/tag/v2.1.0
+- [`CoreHealth-v2.1.0-release.apk`](https://github.com/chromechris/CoreHealth/releases/download/v2.1.0/CoreHealth-v2.1.0-release.apk) (1.68 MB — signed with debug keystore for sideloading)
+- [`CoreHealth-v2.1.0-debug.apk`](https://github.com/chromechris/CoreHealth/releases/download/v2.1.0/CoreHealth-v2.1.0-debug.apk) (5.81 MB)
+- [`CoreHealth-v2.1.0-release.aab`](https://github.com/chromechris/CoreHealth/releases/download/v2.1.0/CoreHealth-v2.1.0-release.aab) (2.44 MB — Android App Bundle; re-sign with your upload keystore before Play Store upload)
+
+---
 
 ## Diagnostic Suite (10 Checks)
 
@@ -26,9 +46,10 @@ A native Kotlin Android app (API 26–36, tested up to Android 17 / API 37) for 
 - **Export / Share:** Share formatted plain-text diagnostic reports via Android's share sheet.
 
 ## Build & Test
-```bash
-./gradlew testDebugUnitTest assembleDebug
-```
-*(Or invoke your local Gradle 8.13 binary with `-p CoreHealth`.)*
+GitHub Actions ([`.github/workflows/android-ci.yml`](.github/workflows/android-ci.yml)) automatically runs unit tests and builds Debug/Release APKs and the Release AAB on every push to `main`.
 
-Output APK: `app/build/outputs/apk/debug/app-debug.apk`
+To build locally with Gradle 8.13 and JDK 17:
+```bash
+gradle testDebugUnitTest assembleDebug assembleRelease bundleRelease --no-daemon
+```
+*(Or via Android Studio / local wrapper once generated.)*

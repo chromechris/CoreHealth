@@ -18,11 +18,13 @@ local.properties
 .env
 .env.*
 
-# Keystores & compiled artifacts
+# Keystores & compiled artifacts (keep installable APKs inside apk/ tracked)
 *.jks
 *.keystore
 *.apk
 *.aab
+!apk/
+!apk/*.apk
 
 # Python cache (if helper scripts are added)
 __pycache__/
