@@ -13,14 +13,20 @@ captures/
 .externalNativeBuild/
 .cxx/
 
-# Local environment & SDK path
+# Local environment, secrets & SDK path
 local.properties
+.env
+.env.*
 
-# Keystores & signed artifacts
+# Keystores & compiled artifacts
 *.jks
 *.keystore
 *.apk
 *.aab
+
+# Python cache (if helper scripts are added)
+__pycache__/
+*.pyc
 
 # OS files
 .DS_Store
